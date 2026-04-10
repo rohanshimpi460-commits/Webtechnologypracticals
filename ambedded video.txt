@@ -1,0 +1,24 @@
+<html>
+<head>
+<title>Navigation and Video</title>
+</head>
+<body>
+<h2> My Website </h2>
+<nav>
+<a href="#">Home</a> |
+<a href="#">About</a> |
+<a href="#">Contact</a>
+</nav>
+<h3>Embedded Video</h3>
+<video width="400" controls>
+<source src="sample.mp4" type="video/mp4">
+Your browser does not support video. </video>
+
+<h3>YouTube / Online Video</h3>
+
+<iframe width="400" height="250"
+src="https://www.youtube.com/embed/9T6c1tZiiwQ" allowfullscreen>
+</iframe>
+
+</body>
+</html>
